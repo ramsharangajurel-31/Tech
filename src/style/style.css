@@ -12,17 +12,13 @@ body {
 /* ========== NAVBAR ========== */
 
 .custom-navbar {
-  background: linear-gradient(
-    135deg,
-    #1e63ff 0%,
-    #3a7bff 40%,
-    #6ea8ff 100%
-  );
-  padding: 1rem 6rem;
+  background:  #1e63ff 0%;
+   padding: 1rem 6rem;
 }
-.navbar-nav .nav-item {
-  margin-left: 5rem;
+.navbar-nav {
+  margin-left: 6rem;
   padding:2px;
+  
 }
 
 .custom-navbar .navbar-brand {
@@ -33,7 +29,7 @@ body {
 
 .custom-navbar .nav-link {
   color: #ffffff !important;
-  margin: 0 12px;
+  margin: 0 10px;
   font-weight: 500;
   transition: 0.3s ease;
 }
@@ -60,12 +56,12 @@ body {
 
 .hero-section {
   min-height: 100vh;
-  background: linear-gradient(
-    135deg,
-    #1e63ff 0%,
-    #3a7bff 40%,
-    #6ea8ff 100%
-  );
+background: linear-gradient(
+  to bottom,
+  #1a5cff 0%,
+  #3f7dff 40%,
+  #8ec5ff 70%
+);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -123,7 +119,7 @@ body {
 
 .btn-primary-custom {
   background: #ffffff;
-  color: #1e63ff;
+  color: black;
   padding: 14px 30px;
   border-radius: 40px;
   border: none;
@@ -132,5 +128,52 @@ body {
 }
 
 .btn-primary-custom:hover {
-  transform: translateY(-3px);
+  transform: translateY(-5px);
+}
+/* ========== HERO SECTION ========== */
+
+.service-section {
+  min-height: 40vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+  padding: 0 20px;
+}
+
+
+
+
+/* HERO CONTENT */
+.service-content h1 {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 25px;
+  justify-content: center;
+}
+
+.service-content p {
+  max-width: 750px;
+  margin: 0 auto 35px auto;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.btn-primary-custom {
+  background: #ffffff;
+  color: black;
+  padding: 14px 30px;
+  border-radius: 40px;
+  border: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+  transform: translateY(-5px);
 }
